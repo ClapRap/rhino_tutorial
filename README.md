@@ -8,6 +8,7 @@ YouTube 频道「视野环球财经」(@RhinoFinance) 会员视频的个人学�
 - **[思维导图.md](思维导图.md)**：整个知识库的思维导图，总览加 6 个主题分图。
 - **[00_总目录.md](00_总目录.md)**：每一期的笔记链接和原视频链接。
 - **`notes/`**：每期一份详细笔记，含 K 线截图和案例。
+- **[rhino_agent/](rhino_agent/README.md)**：本地 AI 投资助手（Claude Code），用这些笔记的方法结合实时行情回答问题，`cd rhino_agent && claude` 启动。
 
 ## 阅读约定
 
