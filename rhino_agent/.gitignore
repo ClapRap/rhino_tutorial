@@ -1,0 +1,5 @@
+# 个人持仓和资料，不上传
+my/
+__pycache__/
+.DS_Store
+.claude/settings.local.json

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      ".."
+    ],
+    "allow": [
+      "Read(../**)",
+      "Grep",
+      "Glob",
+      "Bash(python3 tools/stock_snapshot.py:*)",
+      "Bash(python3 tools/market_regime.py:*)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "deny": [
+      "Edit(../**)"
+    ]
+  }
+}
